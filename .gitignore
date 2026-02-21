@@ -1,0 +1,38 @@
+# godotenv, config files (optional, include or exclude as per your project needs)
+.env
+.env.local
+.env.*.local
+
+# ========================
+# Tool-specific
+# ========================
+# Air live reload temp folder
+/tmp/
+
+# ========================
+# Binaries
+# ========================
+# built application binaries
+/bin/
+/tmp/
+/*.exe
+/*.exe~
+/*.dll
+/*.so
+/*.dylib
+
+
+# ========================
+# OS / IDE files
+# ========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
